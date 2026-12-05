@@ -9599,6 +9599,58 @@
         "errors": []
       },
       "fatal": null
+    },
+    {
+      "runAtUtc": "2026-12-05T17:26:37.825Z",
+      "engines": {
+        "crypto": {
+          "status": "OK",
+          "cards": 38,
+          "parsed": 38,
+          "added": 31,
+          "errors": [],
+          "warnings": [],
+          "emptyKind": null,
+          "httpStatus": 200,
+          "durationMs": 9731,
+          "forward": null,
+          "trackingStarted": false
+        },
+        "tn": {
+          "status": "OK",
+          "cards": 1105,
+          "parsed": 1105,
+          "added": 0,
+          "errors": [],
+          "warnings": [],
+          "emptyKind": null,
+          "httpStatus": 200,
+          "durationMs": 348,
+          "forward": {
+            "ready": false,
+            "locked": true,
+            "counts": {
+              "tercatat_sesuai_protokol": 413,
+              "selesai": 375,
+              "menunggu": 38,
+              "terisi": 238,
+              "minggu_berbeda": 8,
+              "diabaikan_mesin_lain": 0,
+              "dilewati_dedupe": 677
+            },
+            "dibuat": "2026-12-05T16:55:44.384Z"
+          },
+          "trackingStarted": false
+        }
+      },
+      "evaluation": {
+        "checked": 120,
+        "changed": 38,
+        "checkedM2": 320,
+        "changedM2": 43,
+        "errors": []
+      },
+      "fatal": null
     }
   ]
 }
