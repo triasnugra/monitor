@@ -1,16 +1,6 @@
 {
   "runs": [
     {
-      "runAtUtc": "2026-10-27T05:14:14.186Z",
-      "engines": {},
-      "evaluation": {
-        "checked": 206,
-        "changed": 23,
-        "errors": []
-      },
-      "fatal": null
-    },
-    {
       "runAtUtc": "2026-10-27T05:15:23.709Z",
       "engines": {},
       "evaluation": null,
@@ -10124,6 +10114,58 @@
         "changed": 34,
         "checkedM2": 675,
         "changedM2": 96,
+        "errors": []
+      },
+      "fatal": null
+    },
+    {
+      "runAtUtc": "2026-12-26T09:38:04.177Z",
+      "engines": {
+        "crypto": {
+          "status": "OK",
+          "cards": 38,
+          "parsed": 38,
+          "added": 19,
+          "errors": [],
+          "warnings": [],
+          "emptyKind": null,
+          "httpStatus": 200,
+          "durationMs": 8363,
+          "forward": null,
+          "trackingStarted": false
+        },
+        "tn": {
+          "status": "OK",
+          "cards": 1641,
+          "parsed": 1641,
+          "added": 0,
+          "errors": [],
+          "warnings": [],
+          "emptyKind": null,
+          "httpStatus": 200,
+          "durationMs": 445,
+          "forward": {
+            "ready": false,
+            "locked": true,
+            "counts": {
+              "tercatat_sesuai_protokol": 582,
+              "selesai": 530,
+              "menunggu": 52,
+              "terisi": 306,
+              "minggu_berbeda": 11,
+              "diabaikan_mesin_lain": 0,
+              "dilewati_dedupe": 1044
+            },
+            "dibuat": "2026-12-26T05:17:34.278Z"
+          },
+          "trackingStarted": false
+        }
+      },
+      "evaluation": {
+        "checked": 324,
+        "changed": 27,
+        "checkedM2": 659,
+        "changedM2": 68,
         "errors": []
       },
       "fatal": null
