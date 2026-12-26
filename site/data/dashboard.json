@@ -1,21 +1,21 @@
 {
-  "generatedAtUtc": "2026-12-26T09:41:55.730Z",
-  "generatedAtWib": "2026-12-26 16:41",
+  "generatedAtUtc": "2026-12-26T16:14:22.170Z",
+  "generatedAtWib": "2026-12-26 23:14",
   "counts": {
-    "setups": 6071
+    "setups": 6092
   },
   "engines": {
     "independent": {
       "crypto": {
         "summary": {
-          "published": 2336,
+          "published": 2344,
           "triggered": 1154,
           "counts": {
-            "PENDING": 133,
+            "PENDING": 138,
             "TP": 200,
             "SL": 870,
             "CANCELLED": 0,
-            "EXPIRED": 1058,
+            "EXPIRED": 1061,
             "INVALID": 75,
             "AMBIGUOUS": 0
           },
@@ -56,10 +56,10 @@
             "avgMinutesToResult": null
           },
           "AAVE": {
-            "published": 52,
+            "published": 53,
             "triggered": 23,
             "counts": {
-              "PENDING": 3,
+              "PENDING": 4,
               "TP": 2,
               "SL": 20,
               "CANCELLED": 0,
@@ -194,10 +194,10 @@
             "avgMinutesToResult": null
           },
           "AIGENSYN": {
-            "published": 2,
+            "published": 3,
             "triggered": 1,
             "counts": {
-              "PENDING": 0,
+              "PENDING": 1,
               "TP": 1,
               "SL": 0,
               "CANCELLED": 0,
@@ -1427,6 +1427,28 @@
             "avgMinutesToEntry": null,
             "avgMinutesToResult": null
           },
+          "FOGO": {
+            "published": 1,
+            "triggered": 0,
+            "counts": {
+              "PENDING": 1,
+              "TP": 0,
+              "SL": 0,
+              "CANCELLED": 0,
+              "EXPIRED": 0,
+              "INVALID": 0,
+              "AMBIGUOUS": 0
+            },
+            "resolved": 0,
+            "winRate": null,
+            "winRateCI95": null,
+            "expectancyR": null,
+            "avgR": null,
+            "totalR": 0,
+            "maxDrawdownR": 0,
+            "avgMinutesToEntry": null,
+            "avgMinutesToResult": null
+          },
           "FRAX": {
             "published": 5,
             "triggered": 4,
@@ -2129,10 +2151,10 @@
             "avgMinutesToResult": null
           },
           "LTC": {
-            "published": 67,
+            "published": 68,
             "triggered": 37,
             "counts": {
-              "PENDING": 3,
+              "PENDING": 4,
               "TP": 4,
               "SL": 32,
               "CANCELLED": 0,
@@ -2248,11 +2270,11 @@
             "published": 2,
             "triggered": 1,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 0,
               "TP": 0,
               "SL": 1,
               "CANCELLED": 0,
-              "EXPIRED": 0,
+              "EXPIRED": 1,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
@@ -2527,10 +2549,10 @@
             "avgMinutesToResult": 7402.540683333334
           },
           "NEAR": {
-            "published": 58,
+            "published": 59,
             "triggered": 40,
             "counts": {
-              "PENDING": 5,
+              "PENDING": 6,
               "TP": 7,
               "SL": 30,
               "CANCELLED": 0,
@@ -2671,11 +2693,11 @@
             "published": 22,
             "triggered": 11,
             "counts": {
-              "PENDING": 4,
+              "PENDING": 3,
               "TP": 2,
               "SL": 8,
               "CANCELLED": 0,
-              "EXPIRED": 7,
+              "EXPIRED": 8,
               "INVALID": 1,
               "AMBIGUOUS": 0
             },
@@ -2768,11 +2790,11 @@
             "published": 2,
             "triggered": 1,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 0,
               "TP": 1,
               "SL": 0,
               "CANCELLED": 0,
-              "EXPIRED": 0,
+              "EXPIRED": 1,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
@@ -3172,10 +3194,10 @@
             "avgMinutesToResult": null
           },
           "SAHARA": {
-            "published": 1,
+            "published": 2,
             "triggered": 1,
             "counts": {
-              "PENDING": 0,
+              "PENDING": 1,
               "TP": 0,
               "SL": 1,
               "CANCELLED": 0,
@@ -3676,10 +3698,10 @@
             "avgMinutesToResult": null
           },
           "TAO": {
-            "published": 58,
+            "published": 59,
             "triggered": 30,
             "counts": {
-              "PENDING": 4,
+              "PENDING": 5,
               "TP": 3,
               "SL": 25,
               "CANCELLED": 0,
@@ -3936,10 +3958,10 @@
             "avgMinutesToResult": null
           },
           "UNI": {
-            "published": 55,
+            "published": 56,
             "triggered": 29,
             "counts": {
-              "PENDING": 3,
+              "PENDING": 4,
               "TP": 7,
               "SL": 21,
               "CANCELLED": 0,
@@ -4461,14 +4483,14 @@
         },
         "byDirection": {
           "LONG": {
-            "published": 1312,
+            "published": 1318,
             "triggered": 704,
             "counts": {
-              "PENDING": 100,
+              "PENDING": 103,
               "TP": 42,
               "SL": 608,
               "CANCELLED": 0,
-              "EXPIRED": 509,
+              "EXPIRED": 512,
               "INVALID": 53,
               "AMBIGUOUS": 0
             },
@@ -4486,10 +4508,10 @@
             "avgMinutesToResult": 4244.612824974361
           },
           "SHORT": {
-            "published": 1024,
+            "published": 1026,
             "triggered": 450,
             "counts": {
-              "PENDING": 33,
+              "PENDING": 35,
               "TP": 158,
               "SL": 262,
               "CANCELLED": 0,
@@ -4513,10 +4535,10 @@
         },
         "byTimeframe": {
           "1D": {
-            "published": 505,
+            "published": 506,
             "triggered": 229,
             "counts": {
-              "PENDING": 67,
+              "PENDING": 68,
               "TP": 32,
               "SL": 140,
               "CANCELLED": 0,
@@ -4538,14 +4560,14 @@
             "avgMinutesToResult": 8614.946405910845
           },
           "4H": {
-            "published": 1831,
+            "published": 1838,
             "triggered": 925,
             "counts": {
-              "PENDING": 66,
+              "PENDING": 70,
               "TP": 168,
               "SL": 730,
               "CANCELLED": 0,
-              "EXPIRED": 817,
+              "EXPIRED": 820,
               "INVALID": 50,
               "AMBIGUOUS": 0
             },
@@ -4590,10 +4612,10 @@
             "avgMinutesToResult": 5072.55258878205
           },
           "Breakout dengan acceptance, retest level": {
-            "published": 15,
+            "published": 16,
             "triggered": 12,
             "counts": {
-              "PENDING": 0,
+              "PENDING": 1,
               "TP": 7,
               "SL": 5,
               "CANCELLED": 0,
@@ -4640,14 +4662,14 @@
             "avgMinutesToResult": 2457.7248821428566
           },
           "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah": {
-            "published": 495,
+            "published": 496,
             "triggered": 280,
             "counts": {
               "PENDING": 43,
               "TP": 3,
               "SL": 251,
               "CANCELLED": 0,
-              "EXPIRED": 182,
+              "EXPIRED": 183,
               "INVALID": 16,
               "AMBIGUOUS": 0
             },
@@ -4715,10 +4737,10 @@
             "avgMinutesToResult": 1685.69745
           },
           "Sweep Monday High, lalu kembali masuk": {
-            "published": 510,
+            "published": 511,
             "triggered": 154,
             "counts": {
-              "PENDING": 9,
+              "PENDING": 10,
               "TP": 59,
               "SL": 88,
               "CANCELLED": 0,
@@ -4740,14 +4762,14 @@
             "avgMinutesToResult": 3581.5181836734673
           },
           "Sweep Monday Low, lalu reclaim": {
-            "published": 431,
+            "published": 435,
             "triggered": 195,
             "counts": {
-              "PENDING": 35,
+              "PENDING": 37,
               "TP": 24,
               "SL": 163,
               "CANCELLED": 0,
-              "EXPIRED": 184,
+              "EXPIRED": 186,
               "INVALID": 25,
               "AMBIGUOUS": 0
             },
@@ -4765,10 +4787,10 @@
             "avgMinutesToResult": 4225.703134491979
           },
           "Sweep di atas range, lalu kembali masuk": {
-            "published": 51,
+            "published": 52,
             "triggered": 16,
             "counts": {
-              "PENDING": 2,
+              "PENDING": 3,
               "TP": 5,
               "SL": 9,
               "CANCELLED": 0,
@@ -12411,14 +12433,14 @@
     "all": {
       "crypto": {
         "summary": {
-          "published": 4430,
+          "published": 4451,
           "triggered": 1980,
           "counts": {
-            "PENDING": 246,
+            "PENDING": 258,
             "TP": 317,
             "SL": 1554,
             "CANCELLED": 0,
-            "EXPIRED": 2211,
+            "EXPIRED": 2220,
             "INVALID": 102,
             "AMBIGUOUS": 0
           },
@@ -12459,10 +12481,10 @@
             "avgMinutesToResult": null
           },
           "AAVE": {
-            "published": 106,
+            "published": 107,
             "triggered": 42,
             "counts": {
-              "PENDING": 10,
+              "PENDING": 11,
               "TP": 4,
               "SL": 37,
               "CANCELLED": 0,
@@ -12528,10 +12550,10 @@
             "avgMinutesToResult": null
           },
           "ADA": {
-            "published": 78,
+            "published": 79,
             "triggered": 50,
             "counts": {
-              "PENDING": 2,
+              "PENDING": 3,
               "TP": 5,
               "SL": 44,
               "CANCELLED": 0,
@@ -12597,10 +12619,10 @@
             "avgMinutesToResult": null
           },
           "AIGENSYN": {
-            "published": 2,
+            "published": 3,
             "triggered": 1,
             "counts": {
-              "PENDING": 0,
+              "PENDING": 1,
               "TP": 1,
               "SL": 0,
               "CANCELLED": 0,
@@ -12766,10 +12788,10 @@
             "avgMinutesToResult": 1765.4832666666666
           },
           "ARB": {
-            "published": 37,
+            "published": 38,
             "triggered": 20,
             "counts": {
-              "PENDING": 6,
+              "PENDING": 7,
               "TP": 4,
               "SL": 12,
               "CANCELLED": 0,
@@ -12838,10 +12860,10 @@
             "avgMinutesToResult": 7209.082935714286
           },
           "AT": {
-            "published": 8,
+            "published": 9,
             "triggered": 0,
             "counts": {
-              "PENDING": 4,
+              "PENDING": 5,
               "TP": 0,
               "SL": 0,
               "CANCELLED": 0,
@@ -13833,6 +13855,28 @@
             "avgMinutesToEntry": null,
             "avgMinutesToResult": null
           },
+          "FOGO": {
+            "published": 1,
+            "triggered": 0,
+            "counts": {
+              "PENDING": 1,
+              "TP": 0,
+              "SL": 0,
+              "CANCELLED": 0,
+              "EXPIRED": 0,
+              "INVALID": 0,
+              "AMBIGUOUS": 0
+            },
+            "resolved": 0,
+            "winRate": null,
+            "winRateCI95": null,
+            "expectancyR": null,
+            "avgR": null,
+            "totalR": 0,
+            "maxDrawdownR": 0,
+            "avgMinutesToEntry": null,
+            "avgMinutesToResult": null
+          },
           "FRAX": {
             "published": 6,
             "triggered": 5,
@@ -14156,10 +14200,10 @@
             "avgMinutesToResult": 9167.695316666666
           },
           "HYPE": {
-            "published": 135,
+            "published": 136,
             "triggered": 52,
             "counts": {
-              "PENDING": 4,
+              "PENDING": 5,
               "TP": 8,
               "SL": 42,
               "CANCELLED": 0,
@@ -14231,14 +14275,14 @@
             "avgMinutesToResult": 7739.445503333334
           },
           "INJ": {
-            "published": 92,
+            "published": 93,
             "triggered": 24,
             "counts": {
               "PENDING": 6,
               "TP": 3,
               "SL": 19,
               "CANCELLED": 0,
-              "EXPIRED": 63,
+              "EXPIRED": 64,
               "INVALID": 1,
               "AMBIGUOUS": 0
             },
@@ -14535,14 +14579,14 @@
             "avgMinutesToResult": null
           },
           "LTC": {
-            "published": 161,
+            "published": 162,
             "triggered": 71,
             "counts": {
               "PENDING": 13,
               "TP": 4,
               "SL": 66,
               "CANCELLED": 0,
-              "EXPIRED": 77,
+              "EXPIRED": 78,
               "INVALID": 1,
               "AMBIGUOUS": 0
             },
@@ -14651,14 +14695,14 @@
             "avgMinutesToResult": 2654.3222791666667
           },
           "ME": {
-            "published": 2,
+            "published": 3,
             "triggered": 1,
             "counts": {
               "PENDING": 1,
               "TP": 0,
               "SL": 1,
               "CANCELLED": 0,
-              "EXPIRED": 0,
+              "EXPIRED": 1,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
@@ -14792,10 +14836,10 @@
             "avgMinutesToResult": 1896.9167333333335
           },
           "MON": {
-            "published": 1,
+            "published": 2,
             "triggered": 0,
             "counts": {
-              "PENDING": 0,
+              "PENDING": 1,
               "TP": 0,
               "SL": 0,
               "CANCELLED": 0,
@@ -14861,11 +14905,11 @@
             "published": 119,
             "triggered": 61,
             "counts": {
-              "PENDING": 8,
+              "PENDING": 6,
               "TP": 20,
               "SL": 37,
               "CANCELLED": 0,
-              "EXPIRED": 54,
+              "EXPIRED": 56,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
@@ -14933,10 +14977,10 @@
             "avgMinutesToResult": 3991.5693791666667
           },
           "NEAR": {
-            "published": 144,
+            "published": 145,
             "triggered": 92,
             "counts": {
-              "PENDING": 11,
+              "PENDING": 12,
               "TP": 16,
               "SL": 72,
               "CANCELLED": 0,
@@ -15077,11 +15121,11 @@
             "published": 39,
             "triggered": 16,
             "counts": {
-              "PENDING": 13,
+              "PENDING": 12,
               "TP": 2,
               "SL": 12,
               "CANCELLED": 0,
-              "EXPIRED": 11,
+              "EXPIRED": 12,
               "INVALID": 1,
               "AMBIGUOUS": 0
             },
@@ -15171,14 +15215,14 @@
             "avgMinutesToResult": 3243.302775
           },
           "ORCA": {
-            "published": 2,
+            "published": 3,
             "triggered": 1,
             "counts": {
               "PENDING": 1,
               "TP": 1,
               "SL": 0,
               "CANCELLED": 0,
-              "EXPIRED": 0,
+              "EXPIRED": 1,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
@@ -15340,10 +15384,10 @@
             "avgMinutesToResult": 459.2028375
           },
           "PUMP": {
-            "published": 70,
+            "published": 71,
             "triggered": 43,
             "counts": {
-              "PENDING": 3,
+              "PENDING": 4,
               "TP": 6,
               "SL": 36,
               "CANCELLED": 0,
@@ -15578,10 +15622,10 @@
             "avgMinutesToResult": null
           },
           "SAHARA": {
-            "published": 1,
+            "published": 2,
             "triggered": 1,
             "counts": {
-              "PENDING": 0,
+              "PENDING": 1,
               "TP": 0,
               "SL": 1,
               "CANCELLED": 0,
@@ -15969,11 +16013,11 @@
             "published": 24,
             "triggered": 6,
             "counts": {
-              "PENDING": 4,
+              "PENDING": 3,
               "TP": 1,
               "SL": 2,
               "CANCELLED": 0,
-              "EXPIRED": 15,
+              "EXPIRED": 16,
               "INVALID": 2,
               "AMBIGUOUS": 0
             },
@@ -16082,10 +16126,10 @@
             "avgMinutesToResult": null
           },
           "TAO": {
-            "published": 131,
+            "published": 132,
             "triggered": 65,
             "counts": {
-              "PENDING": 7,
+              "PENDING": 8,
               "TP": 3,
               "SL": 59,
               "CANCELLED": 0,
@@ -16345,10 +16389,10 @@
             "avgMinutesToResult": null
           },
           "UNI": {
-            "published": 147,
+            "published": 148,
             "triggered": 64,
             "counts": {
-              "PENDING": 12,
+              "PENDING": 13,
               "TP": 12,
               "SL": 49,
               "CANCELLED": 0,
@@ -16602,10 +16646,10 @@
             "avgMinutesToResult": null
           },
           "XLM": {
-            "published": 35,
+            "published": 36,
             "triggered": 18,
             "counts": {
-              "PENDING": 3,
+              "PENDING": 4,
               "TP": 3,
               "SL": 12,
               "CANCELLED": 0,
@@ -16652,10 +16696,10 @@
             "avgMinutesToResult": 1597.6949916666667
           },
           "XRP": {
-            "published": 95,
+            "published": 96,
             "triggered": 51,
             "counts": {
-              "PENDING": 2,
+              "PENDING": 3,
               "TP": 17,
               "SL": 32,
               "CANCELLED": 0,
@@ -16724,14 +16768,14 @@
             "avgMinutesToResult": 17653.045716666667
           },
           "ZEC": {
-            "published": 139,
+            "published": 140,
             "triggered": 53,
             "counts": {
               "PENDING": 2,
               "TP": 17,
               "SL": 35,
               "CANCELLED": 0,
-              "EXPIRED": 84,
+              "EXPIRED": 85,
               "INVALID": 1,
               "AMBIGUOUS": 0
             },
@@ -16793,10 +16837,10 @@
             "avgMinutesToResult": null
           },
           "ZKC": {
-            "published": 4,
+            "published": 5,
             "triggered": 1,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 2,
               "TP": 1,
               "SL": 0,
               "CANCELLED": 0,
@@ -16870,14 +16914,14 @@
         },
         "byDirection": {
           "LONG": {
-            "published": 2546,
+            "published": 2562,
             "triggered": 1310,
             "counts": {
-              "PENDING": 188,
+              "PENDING": 196,
               "TP": 90,
               "SL": 1149,
               "CANCELLED": 0,
-              "EXPIRED": 1056,
+              "EXPIRED": 1064,
               "INVALID": 63,
               "AMBIGUOUS": 0
             },
@@ -16895,14 +16939,14 @@
             "avgMinutesToResult": 3901.094972195341
           },
           "SHORT": {
-            "published": 1884,
+            "published": 1889,
             "triggered": 670,
             "counts": {
-              "PENDING": 58,
+              "PENDING": 62,
               "TP": 227,
               "SL": 405,
               "CANCELLED": 0,
-              "EXPIRED": 1155,
+              "EXPIRED": 1156,
               "INVALID": 39,
               "AMBIGUOUS": 0
             },
@@ -16922,10 +16966,10 @@
         },
         "byTimeframe": {
           "1D": {
-            "published": 668,
+            "published": 669,
             "triggered": 286,
             "counts": {
-              "PENDING": 86,
+              "PENDING": 87,
               "TP": 47,
               "SL": 171,
               "CANCELLED": 0,
@@ -16947,14 +16991,14 @@
             "avgMinutesToResult": 8806.61528004586
           },
           "4H": {
-            "published": 3762,
+            "published": 3782,
             "triggered": 1694,
             "counts": {
-              "PENDING": 160,
+              "PENDING": 171,
               "TP": 270,
               "SL": 1383,
               "CANCELLED": 0,
-              "EXPIRED": 1882,
+              "EXPIRED": 1891,
               "INVALID": 67,
               "AMBIGUOUS": 0
             },
@@ -16999,10 +17043,10 @@
             "avgMinutesToResult": 5551.605040168971
           },
           "Breakout dengan acceptance, retest level": {
-            "published": 18,
+            "published": 19,
             "triggered": 14,
             "counts": {
-              "PENDING": 0,
+              "PENDING": 1,
               "TP": 8,
               "SL": 6,
               "CANCELLED": 0,
@@ -17024,10 +17068,10 @@
             "avgMinutesToResult": 1860.8085345238094
           },
           "Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah": {
-            "published": 172,
+            "published": 175,
             "triggered": 59,
             "counts": {
-              "PENDING": 12,
+              "PENDING": 15,
               "TP": 10,
               "SL": 46,
               "CANCELLED": 0,
@@ -17049,14 +17093,14 @@
             "avgMinutesToResult": 2629.594322321427
           },
           "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah": {
-            "published": 1011,
+            "published": 1012,
             "triggered": 591,
             "counts": {
               "PENDING": 61,
               "TP": 18,
               "SL": 539,
               "CANCELLED": 0,
-              "EXPIRED": 371,
+              "EXPIRED": 372,
               "INVALID": 22,
               "AMBIGUOUS": 0
             },
@@ -17124,14 +17168,14 @@
             "avgMinutesToResult": 1818.9476533333334
           },
           "Sweep Monday High, lalu kembali masuk": {
-            "published": 1146,
+            "published": 1147,
             "triggered": 268,
             "counts": {
               "PENDING": 21,
               "TP": 91,
               "SL": 168,
               "CANCELLED": 0,
-              "EXPIRED": 849,
+              "EXPIRED": 850,
               "INVALID": 17,
               "AMBIGUOUS": 0
             },
@@ -17149,14 +17193,14 @@
             "avgMinutesToResult": 3860.409914092664
           },
           "Sweep Monday Low, lalu reclaim": {
-            "published": 975,
+            "published": 989,
             "triggered": 385,
             "counts": {
-              "PENDING": 98,
+              "PENDING": 105,
               "TP": 49,
               "SL": 324,
               "CANCELLED": 0,
-              "EXPIRED": 478,
+              "EXPIRED": 485,
               "INVALID": 26,
               "AMBIGUOUS": 0
             },
@@ -17174,10 +17218,10 @@
             "avgMinutesToResult": 4141.411759740837
           },
           "Sweep di atas range, lalu kembali masuk": {
-            "published": 65,
+            "published": 66,
             "triggered": 22,
             "counts": {
-              "PENDING": 3,
+              "PENDING": 4,
               "TP": 7,
               "SL": 12,
               "CANCELLED": 0,
@@ -24968,14 +25012,14 @@
         "crypto": {
           "monitor": {
             "summary": {
-              "published": 2336,
+              "published": 2344,
               "triggered": 1154,
               "counts": {
-                "PENDING": 133,
+                "PENDING": 138,
                 "TP": 200,
                 "SL": 870,
                 "CANCELLED": 0,
-                "EXPIRED": 1058,
+                "EXPIRED": 1061,
                 "INVALID": 75,
                 "AMBIGUOUS": 0
               },
@@ -24994,14 +25038,14 @@
             },
             "byDirection": {
               "LONG": {
-                "published": 1312,
+                "published": 1318,
                 "triggered": 704,
                 "counts": {
-                  "PENDING": 100,
+                  "PENDING": 103,
                   "TP": 42,
                   "SL": 608,
                   "CANCELLED": 0,
-                  "EXPIRED": 509,
+                  "EXPIRED": 512,
                   "INVALID": 53,
                   "AMBIGUOUS": 0
                 },
@@ -25019,10 +25063,10 @@
                 "avgMinutesToResult": 4244.612824974361
               },
               "SHORT": {
-                "published": 1024,
+                "published": 1026,
                 "triggered": 450,
                 "counts": {
-                  "PENDING": 33,
+                  "PENDING": 35,
                   "TP": 158,
                   "SL": 262,
                   "CANCELLED": 0,
@@ -25047,14 +25091,14 @@
           },
           "mesin2": {
             "summary": {
-              "published": 2336,
+              "published": 2344,
               "triggered": 1469,
               "counts": {
-                "PENDING": 183,
+                "PENDING": 188,
                 "TP": 220,
                 "SL": 972,
                 "CANCELLED": 0,
-                "EXPIRED": 920,
+                "EXPIRED": 923,
                 "INVALID": 41,
                 "AMBIGUOUS": 0
               },
@@ -25073,14 +25117,14 @@
             },
             "byDirection": {
               "LONG": {
-                "published": 1312,
+                "published": 1318,
                 "triggered": 896,
                 "counts": {
-                  "PENDING": 150,
+                  "PENDING": 153,
                   "TP": 53,
                   "SL": 669,
                   "CANCELLED": 0,
-                  "EXPIRED": 405,
+                  "EXPIRED": 408,
                   "INVALID": 35,
                   "AMBIGUOUS": 0
                 },
@@ -25098,10 +25142,10 @@
                 "avgMinutesToResult": 3413.0499508079447
               },
               "SHORT": {
-                "published": 1024,
+                "published": 1026,
                 "triggered": 573,
                 "counts": {
-                  "PENDING": 33,
+                  "PENDING": 35,
                   "TP": 167,
                   "SL": 303,
                   "CANCELLED": 0,
@@ -25369,14 +25413,14 @@
         "crypto": {
           "monitor": {
             "summary": {
-              "published": 4430,
+              "published": 4451,
               "triggered": 1980,
               "counts": {
-                "PENDING": 246,
+                "PENDING": 258,
                 "TP": 317,
                 "SL": 1554,
                 "CANCELLED": 0,
-                "EXPIRED": 2211,
+                "EXPIRED": 2220,
                 "INVALID": 102,
                 "AMBIGUOUS": 0
               },
@@ -25395,14 +25439,14 @@
             },
             "byDirection": {
               "LONG": {
-                "published": 2546,
+                "published": 2562,
                 "triggered": 1310,
                 "counts": {
-                  "PENDING": 188,
+                  "PENDING": 196,
                   "TP": 90,
                   "SL": 1149,
                   "CANCELLED": 0,
-                  "EXPIRED": 1056,
+                  "EXPIRED": 1064,
                   "INVALID": 63,
                   "AMBIGUOUS": 0
                 },
@@ -25420,14 +25464,14 @@
                 "avgMinutesToResult": 3901.094972195341
               },
               "SHORT": {
-                "published": 1884,
+                "published": 1889,
                 "triggered": 670,
                 "counts": {
-                  "PENDING": 58,
+                  "PENDING": 62,
                   "TP": 227,
                   "SL": 405,
                   "CANCELLED": 0,
-                  "EXPIRED": 1155,
+                  "EXPIRED": 1156,
                   "INVALID": 39,
                   "AMBIGUOUS": 0
                 },
@@ -25448,14 +25492,14 @@
           },
           "mesin2": {
             "summary": {
-              "published": 4430,
+              "published": 4451,
               "triggered": 2622,
               "counts": {
-                "PENDING": 416,
+                "PENDING": 424,
                 "TP": 386,
                 "SL": 1794,
                 "CANCELLED": 0,
-                "EXPIRED": 1788,
+                "EXPIRED": 1801,
                 "INVALID": 46,
                 "AMBIGUOUS": 0
               },
@@ -25474,14 +25518,14 @@
             },
             "byDirection": {
               "LONG": {
-                "published": 2546,
+                "published": 2562,
                 "triggered": 1687,
                 "counts": {
-                  "PENDING": 347,
+                  "PENDING": 352,
                   "TP": 119,
                   "SL": 1291,
                   "CANCELLED": 0,
-                  "EXPIRED": 751,
+                  "EXPIRED": 762,
                   "INVALID": 38,
                   "AMBIGUOUS": 0
                 },
@@ -25499,14 +25543,14 @@
                 "avgMinutesToResult": 3376.047666867637
               },
               "SHORT": {
-                "published": 1884,
+                "published": 1889,
                 "triggered": 935,
                 "counts": {
-                  "PENDING": 69,
+                  "PENDING": 72,
                   "TP": 267,
                   "SL": 503,
                   "CANCELLED": 0,
-                  "EXPIRED": 1037,
+                  "EXPIRED": 1039,
                   "INVALID": 8,
                   "AMBIGUOUS": 0
                 },
@@ -26017,12 +26061,12 @@
         {
           "mesin2": "NOT_FILLED",
           "monitor": "EXPIRED/TP_REACHED_BEFORE_ENTRY",
-          "n": 929
+          "n": 937
         },
         {
           "mesin2": "NOT_FILLED",
           "monitor": "EXPIRED/ENTRY_TTL",
-          "n": 426
+          "n": 429
         },
         {
           "mesin2": "TP",
@@ -26035,14 +26079,14 @@
           "n": 212
         },
         {
+          "mesin2": "PENDING",
+          "monitor": "PENDING/WAITING_ENTRY",
+          "n": 136
+        },
+        {
           "mesin2": "SL",
           "monitor": "EXPIRED/ENTRY_TTL",
           "n": 129
-        },
-        {
-          "mesin2": "PENDING",
-          "monitor": "PENDING/WAITING_ENTRY",
-          "n": 126
         },
         {
           "mesin2": "TP",
@@ -26052,7 +26096,7 @@
         {
           "mesin2": "PENDING",
           "monitor": "EXPIRED/TP_REACHED_BEFORE_ENTRY",
-          "n": 124
+          "n": 122
         },
         {
           "mesin2": "EXPIRED_FILLED",
@@ -26062,17 +26106,17 @@
         {
           "mesin2": "PENDING",
           "monitor": "EXPIRED/ENTRY_TTL",
-          "n": 87
+          "n": 85
+        },
+        {
+          "mesin2": "EXPIRED_FILLED",
+          "monitor": "EXPIRED/ENTRY_TTL",
+          "n": 84
         },
         {
           "mesin2": "EXPIRED_FILLED",
           "monitor": "TP",
           "n": 83
-        },
-        {
-          "mesin2": "EXPIRED_FILLED",
-          "monitor": "EXPIRED/ENTRY_TTL",
-          "n": 82
         },
         {
           "mesin2": "EXPIRED_FILLED",
@@ -26107,7 +26151,7 @@
         {
           "mesin2": "PENDING",
           "monitor": "PENDING/NO_CLOSED_CANDLES_YET",
-          "n": 19
+          "n": 21
         },
         {
           "mesin2": "INVALID",
@@ -26156,7 +26200,7 @@
           }
         ],
         "sourceChangedSinceFirstSeen": 1276,
-        "lastSourceRefreshUtc": "2026-12-26T09:38:04.425Z",
+        "lastSourceRefreshUtc": "2026-12-26T16:09:23.890Z",
         "neverRefreshed": 0
       }
     },
@@ -43044,6 +43088,972 @@
   ],
   "setups": [
     {
+      "id": "crypto-9c22ec34636b",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "SAHARA",
+      "direction": "SHORT",
+      "entryType": "limit",
+      "entry": 0.00439,
+      "entryRange": null,
+      "tp": [
+        0.00382
+      ],
+      "sl": 0.00504,
+      "rr": 0.88,
+      "riskPct": null,
+      "reason": "Sweep di atas range, lalu kembali masuk",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "latestOriginalStatus": "Jauh",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-9c22ec34636b",
+      "isPrimary": true,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-e0c105333aca",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "XLM",
+      "direction": "LONG",
+      "entryType": "limit",
+      "entry": 0.111,
+      "entryRange": null,
+      "tp": [
+        0.116
+      ],
+      "sl": 0.109,
+      "rr": 2.5,
+      "riskPct": null,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Menunggu retest",
+      "latestOriginalStatus": "Menunggu retest",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-f36f6a3ef4c9",
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-b02de472fa80",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "LTC",
+      "direction": "SHORT",
+      "entryType": "limit",
+      "entry": 43.38,
+      "entryRange": null,
+      "tp": [
+        37.835
+      ],
+      "sl": 43.937,
+      "rr": 9.96,
+      "riskPct": null,
+      "reason": "Sweep Monday High, lalu kembali masuk",
+      "timeframe": "4H",
+      "originalStatus": "Menunggu retest",
+      "latestOriginalStatus": "Menunggu retest",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-b02de472fa80",
+      "isPrimary": true,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-a49c1f7c81cd",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "NEAR",
+      "direction": "LONG",
+      "entryType": "limit",
+      "entry": 2.147,
+      "entryRange": null,
+      "tp": [
+        2.537
+      ],
+      "sl": 2.017,
+      "rr": 3,
+      "riskPct": null,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Menunggu retest",
+      "latestOriginalStatus": "Menunggu retest",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-a49c1f7c81cd",
+      "isPrimary": true,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-6792ec488af5",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "ZEC",
+      "direction": "LONG",
+      "entryType": "limit",
+      "entry": 608.8,
+      "entryRange": null,
+      "tp": [
+        728.2
+      ],
+      "sl": 580.7,
+      "rr": 4.25,
+      "riskPct": null,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "latestOriginalStatus": "Jauh",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-31078d755102",
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-bd9751b22f04",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "AT",
+      "direction": "LONG",
+      "entryType": "limit",
+      "entry": 0.0425,
+      "entryRange": null,
+      "tp": [
+        0.104
+      ],
+      "sl": 0.0394,
+      "rr": 19.84,
+      "riskPct": null,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "latestOriginalStatus": "Jauh",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-129734c57b27",
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-467f34857570",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "MON",
+      "direction": "LONG",
+      "entryType": "limit",
+      "entry": 0.00742,
+      "entryRange": null,
+      "tp": [
+        0.00784
+      ],
+      "sl": 0.00709,
+      "rr": 1.27,
+      "riskPct": null,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "latestOriginalStatus": "Jauh",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-caedd30cdcc4",
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-57b56dbeae73",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "ORCA",
+      "direction": "LONG",
+      "entryType": "limit",
+      "entry": 0.935,
+      "entryRange": null,
+      "tp": [
+        1.016
+      ],
+      "sl": 0.898,
+      "rr": 2.19,
+      "riskPct": null,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "latestOriginalStatus": "Jauh",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-9b2717cbe70a",
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-1518907236fb",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "TAO",
+      "direction": "LONG",
+      "entryType": "limit",
+      "entry": 163.5,
+      "entryRange": null,
+      "tp": [
+        182.8
+      ],
+      "sl": 156.7,
+      "rr": 2.84,
+      "riskPct": null,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "latestOriginalStatus": "Jauh",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-1518907236fb",
+      "isPrimary": true,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-b3d2bd1ca131",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "XRP",
+      "direction": "LONG",
+      "entryType": "limit",
+      "entry": 0.744,
+      "entryRange": null,
+      "tp": [
+        0.77
+      ],
+      "sl": 0.73,
+      "rr": 1.86,
+      "riskPct": null,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "latestOriginalStatus": "Jauh",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-e4e4ac15cc5c",
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-c8f59f789d98",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "INJ",
+      "direction": "LONG",
+      "entryType": "limit",
+      "entry": 4.759,
+      "entryRange": null,
+      "tp": [
+        5.032
+      ],
+      "sl": 4.657,
+      "rr": 2.68,
+      "riskPct": null,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "latestOriginalStatus": "Jauh",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-f36d8f36603b",
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-26030d5c5508",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "ARB",
+      "direction": "LONG",
+      "entryType": "limit",
+      "entry": 0.102,
+      "entryRange": null,
+      "tp": [
+        0.105
+      ],
+      "sl": 0.0986,
+      "rr": 0.88,
+      "riskPct": null,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Menunggu retest",
+      "latestOriginalStatus": "Menunggu retest",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-b1ce8778f0f8",
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-a3cbb4d8cb60",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "ADA",
+      "direction": "LONG",
+      "entryType": "limit",
+      "entry": 0.124,
+      "entryRange": null,
+      "tp": [
+        0.135
+      ],
+      "sl": 0.121,
+      "rr": 3.67,
+      "riskPct": null,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Menunggu retest",
+      "latestOriginalStatus": "Menunggu retest",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-41a2829b7395",
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-3ceae2e58ba5",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "FOGO",
+      "direction": "LONG",
+      "entryType": "limit",
+      "entry": 0.00135,
+      "entryRange": null,
+      "tp": [
+        0.00147
+      ],
+      "sl": 0.00127,
+      "rr": 1.5,
+      "riskPct": null,
+      "reason": "Breakout dengan acceptance, retest level",
+      "timeframe": "4H",
+      "originalStatus": "Aktif",
+      "latestOriginalStatus": "Aktif",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-3ceae2e58ba5",
+      "isPrimary": true,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-f743a641778f",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "ME",
+      "direction": "LONG",
+      "entryType": "limit",
+      "entry": 0.0269,
+      "entryRange": null,
+      "tp": [
+        0.0301
+      ],
+      "sl": 0.0254,
+      "rr": 2.13,
+      "riskPct": null,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "latestOriginalStatus": "Jauh",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-31f3c878c91a",
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-95a2a382e9ac",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "AIGENSYN",
+      "direction": "LONG",
+      "entryType": "limit",
+      "entry": 0.0101,
+      "entryRange": null,
+      "tp": [
+        0.0161
+      ],
+      "sl": 0.00951,
+      "rr": 10.17,
+      "riskPct": null,
+      "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah",
+      "timeframe": "1D",
+      "originalStatus": "Jauh",
+      "latestOriginalStatus": "Jauh",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-95a2a382e9ac",
+      "isPrimary": true,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-994015546715",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "UNI",
+      "direction": "LONG",
+      "entryType": "limit",
+      "entry": 4.225,
+      "entryRange": null,
+      "tp": [
+        4.62
+      ],
+      "sl": 4.139,
+      "rr": 4.59,
+      "riskPct": null,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Menunggu retest",
+      "latestOriginalStatus": "Menunggu retest",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-994015546715",
+      "isPrimary": true,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-2dc7b56b6f1e",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "AAVE",
+      "direction": "LONG",
+      "entryType": "limit",
+      "entry": 90.32,
+      "entryRange": null,
+      "tp": [
+        100
+      ],
+      "sl": 87.99,
+      "rr": 4.15,
+      "riskPct": null,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Menunggu retest",
+      "latestOriginalStatus": "Menunggu retest",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-2dc7b56b6f1e",
+      "isPrimary": true,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-9500e691fe51",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "PUMP",
+      "direction": "SHORT",
+      "entryType": "limit",
+      "entry": 0.00318,
+      "entryRange": null,
+      "tp": [
+        0.00266
+      ],
+      "sl": 0.00327,
+      "rr": 5.78,
+      "riskPct": null,
+      "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah",
+      "timeframe": "4H",
+      "originalStatus": "Menunggu retest",
+      "latestOriginalStatus": "Menunggu retest",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-131f41ad2b1f",
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-a10e528cf1e2",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "HYPE",
+      "direction": "SHORT",
+      "entryType": "limit",
+      "entry": 70.38,
+      "entryRange": null,
+      "tp": [
+        63.635
+      ],
+      "sl": 71.405,
+      "rr": 6.58,
+      "riskPct": null,
+      "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah",
+      "timeframe": "4H",
+      "originalStatus": "Aktif",
+      "latestOriginalStatus": "Aktif",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-a1eb41151ff4",
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
+      "id": "crypto-0f107a1fa57a",
+      "engine": "crypto",
+      "analysisWib": "2026-12-26 23:09",
+      "analysisUtc": "2026-12-26T16:09:23.890Z",
+      "ticker": "ZKC",
+      "direction": "SHORT",
+      "entryType": "limit",
+      "entry": 0.022,
+      "entryRange": null,
+      "tp": [
+        0.0155
+      ],
+      "sl": 0.023,
+      "rr": 6.5,
+      "riskPct": null,
+      "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "latestOriginalStatus": "Jauh",
+      "result": "PENDING",
+      "resultWib": null,
+      "resultTimeSource": null,
+      "entryWib": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "clusterId": "crypto-7e5efc966cd4",
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "sourceR": null,
+      "priceDataError": null,
+      "m2Result": "PENDING",
+      "m2Label": "menunggu",
+      "m2R": null,
+      "m2EntryWib": null,
+      "m2ResultWib": null,
+      "m2Notes": [
+        "Menunggu entry tersentuh."
+      ],
+      "sourceExitWib": null
+    },
+    {
       "id": "crypto-882129a3a3f1",
       "engine": "crypto",
       "analysisWib": "2026-12-26 16:38",
@@ -43069,9 +44079,9 @@
       "entryWib": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "clusterId": "crypto-07be57d2dcbe",
       "isPrimary": false,
@@ -43109,15 +44119,15 @@
       "timeframe": "4H",
       "originalStatus": "Jauh",
       "latestOriginalStatus": "Jauh",
-      "result": "PENDING",
-      "resultWib": null,
-      "resultTimeSource": null,
+      "result": "EXPIRED",
+      "resultWib": "2026-12-26 16:39",
+      "resultTimeSource": "candle",
       "entryWib": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "EXPIRED: TP_REACHED_BEFORE_ENTRY"
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "TP_REACHED_BEFORE_ENTRY",
       "warnings": [],
       "clusterId": "crypto-31078d755102",
       "isPrimary": false,
@@ -43155,15 +44165,15 @@
       "timeframe": "4H",
       "originalStatus": "Jauh",
       "latestOriginalStatus": "Jauh",
-      "result": "PENDING",
-      "resultWib": null,
-      "resultTimeSource": null,
+      "result": "EXPIRED",
+      "resultWib": "2026-12-26 16:39",
+      "resultTimeSource": "candle",
       "entryWib": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "EXPIRED: TP_REACHED_BEFORE_ENTRY"
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "TP_REACHED_BEFORE_ENTRY",
       "warnings": [],
       "clusterId": "crypto-ec0968ef2a58",
       "isPrimary": false,
@@ -43207,9 +44217,9 @@
       "entryWib": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "clusterId": "crypto-129734c57b27",
       "isPrimary": false,
@@ -43253,9 +44263,9 @@
       "entryWib": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "clusterId": "crypto-5f028b780f55",
       "isPrimary": true,
@@ -43293,15 +44303,15 @@
       "timeframe": "4H",
       "originalStatus": "Jauh",
       "latestOriginalStatus": "Jauh",
-      "result": "PENDING",
-      "resultWib": null,
-      "resultTimeSource": null,
+      "result": "EXPIRED",
+      "resultWib": "2026-12-26 16:39",
+      "resultTimeSource": "candle",
       "entryWib": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "EXPIRED: TP_REACHED_BEFORE_ENTRY"
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "TP_REACHED_BEFORE_ENTRY",
       "warnings": [],
       "clusterId": "crypto-9b2717cbe70a",
       "isPrimary": true,
@@ -43339,15 +44349,15 @@
       "timeframe": "4H",
       "originalStatus": "Jauh",
       "latestOriginalStatus": "Jauh",
-      "result": "PENDING",
-      "resultWib": null,
-      "resultTimeSource": null,
+      "result": "EXPIRED",
+      "resultWib": "2026-12-26 16:39",
+      "resultTimeSource": "candle",
       "entryWib": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "EXPIRED: TP_REACHED_BEFORE_ENTRY"
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "TP_REACHED_BEFORE_ENTRY",
       "warnings": [],
       "clusterId": "crypto-76f1e1b3159a",
       "isPrimary": false,
@@ -43385,15 +44395,15 @@
       "timeframe": "4H",
       "originalStatus": "Jauh",
       "latestOriginalStatus": "Jauh",
-      "result": "PENDING",
-      "resultWib": null,
-      "resultTimeSource": null,
+      "result": "EXPIRED",
+      "resultWib": "2026-12-26 16:39",
+      "resultTimeSource": "candle",
       "entryWib": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "EXPIRED: TP_REACHED_BEFORE_ENTRY"
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "TP_REACHED_BEFORE_ENTRY",
       "warnings": [],
       "clusterId": "crypto-f36d8f36603b",
       "isPrimary": false,
@@ -43437,9 +44447,9 @@
       "entryWib": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "clusterId": "crypto-b1ce8778f0f8",
       "isPrimary": false,
@@ -43483,9 +44493,9 @@
       "entryWib": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "clusterId": "crypto-28cb83c40beb",
       "isPrimary": false,
@@ -43529,9 +44539,9 @@
       "entryWib": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "clusterId": "crypto-b5ae93825db6",
       "isPrimary": false,
@@ -43575,9 +44585,9 @@
       "entryWib": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "clusterId": "crypto-d6eecad845d4",
       "isPrimary": false,
@@ -43621,9 +44631,9 @@
       "entryWib": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "clusterId": "crypto-c5d6ad76cce2",
       "isPrimary": true,
@@ -43661,15 +44671,15 @@
       "timeframe": "4H",
       "originalStatus": "Jauh",
       "latestOriginalStatus": "Jauh",
-      "result": "PENDING",
-      "resultWib": null,
-      "resultTimeSource": null,
+      "result": "EXPIRED",
+      "resultWib": "2026-12-26 16:39",
+      "resultTimeSource": "candle",
       "entryWib": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "EXPIRED: TP_REACHED_BEFORE_ENTRY"
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "TP_REACHED_BEFORE_ENTRY",
       "warnings": [],
       "clusterId": "crypto-31f3c878c91a",
       "isPrimary": true,
@@ -43713,9 +44723,9 @@
       "entryWib": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "clusterId": "crypto-d16911b1af06",
       "isPrimary": false,
@@ -43759,9 +44769,9 @@
       "entryWib": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "clusterId": "crypto-131f41ad2b1f",
       "isPrimary": false,
@@ -43805,9 +44815,9 @@
       "entryWib": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "clusterId": "crypto-a1eb41151ff4",
       "isPrimary": false,
@@ -43844,16 +44854,16 @@
       "reason": "Sweep Monday Low, lalu reclaim",
       "timeframe": "4H",
       "originalStatus": "Menunggu retest",
-      "latestOriginalStatus": "Menunggu retest",
+      "latestOriginalStatus": "Aktif",
       "result": "PENDING",
       "resultWib": null,
       "resultTimeSource": null,
       "entryWib": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "clusterId": "crypto-09266a5ac402",
       "isPrimary": true,
@@ -43897,9 +44907,9 @@
       "entryWib": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "clusterId": "crypto-7e5efc966cd4",
       "isPrimary": true,
@@ -58480,15 +59490,15 @@
       "timeframe": "4H",
       "originalStatus": "Jauh",
       "latestOriginalStatus": "Jauh",
-      "result": "PENDING",
-      "resultWib": null,
-      "resultTimeSource": null,
+      "result": "EXPIRED",
+      "resultWib": "2026-12-26 18:18",
+      "resultTimeSource": "timeout",
       "entryWib": null,
       "r": null,
       "notes": [
-        "Menunggu entry tersentuh."
+        "Entry tidak tersentuh dalam batas waktu evaluasi."
       ],
-      "reasonCode": "WAITING_ENTRY",
+      "reasonCode": "ENTRY_TTL",
       "warnings": [],
       "clusterId": "crypto-593d308c24cf",
       "isPrimary": false,
@@ -58664,15 +59674,15 @@
       "timeframe": "4H",
       "originalStatus": "Menunggu retest",
       "latestOriginalStatus": "Menunggu retest",
-      "result": "PENDING",
-      "resultWib": null,
-      "resultTimeSource": null,
+      "result": "EXPIRED",
+      "resultWib": "2026-12-26 18:18",
+      "resultTimeSource": "timeout",
       "entryWib": null,
       "r": null,
       "notes": [
-        "Menunggu entry tersentuh."
+        "Entry tidak tersentuh dalam batas waktu evaluasi."
       ],
-      "reasonCode": "WAITING_ENTRY",
+      "reasonCode": "ENTRY_TTL",
       "warnings": [],
       "clusterId": "crypto-178d1ee2cb8b",
       "isPrimary": false,
@@ -58941,15 +59951,15 @@
       "timeframe": "4H",
       "originalStatus": "Menunggu retest",
       "latestOriginalStatus": "Menunggu retest",
-      "result": "PENDING",
-      "resultWib": null,
-      "resultTimeSource": null,
+      "result": "EXPIRED",
+      "resultWib": "2026-12-26 18:18",
+      "resultTimeSource": "timeout",
       "entryWib": null,
       "r": null,
       "notes": [
-        "Menunggu entry tersentuh."
+        "Entry tidak tersentuh dalam batas waktu evaluasi."
       ],
-      "reasonCode": "WAITING_ENTRY",
+      "reasonCode": "ENTRY_TTL",
       "warnings": [],
       "clusterId": "crypto-d2d3eab0727e",
       "isPrimary": true,
@@ -74606,13 +75616,13 @@
       "sourceResult": null,
       "sourceR": null,
       "priceDataError": null,
-      "m2Result": "PENDING",
-      "m2Label": "menunggu",
+      "m2Result": "EXPIRED_FILLED",
+      "m2Label": "kedaluwarsa",
       "m2R": null,
       "m2EntryWib": "2026-12-23 00:00",
-      "m2ResultWib": null,
+      "m2ResultWib": "2026-12-26 20:58",
       "m2Notes": [
-        "Entry terisi; menunggu TP/SL/due."
+        "Terisi tetapi TP/SL tidak tercapai sebelum due; dinilai di close candle terakhir (tidak dihitung menang/kalah)."
       ],
       "sourceExitWib": null
     },
@@ -74699,13 +75709,13 @@
       "sourceResult": null,
       "sourceR": null,
       "priceDataError": null,
-      "m2Result": "PENDING",
-      "m2Label": "menunggu",
+      "m2Result": "NOT_FILLED",
+      "m2Label": "tidak terisi",
       "m2R": null,
       "m2EntryWib": null,
-      "m2ResultWib": null,
+      "m2ResultWib": "2026-12-26 20:58",
       "m2Notes": [
-        "Menunggu entry tersentuh."
+        "Habis waktu tanpa entry tersentuh (0R)."
       ],
       "sourceExitWib": null
     },
@@ -74745,13 +75755,13 @@
       "sourceResult": null,
       "sourceR": null,
       "priceDataError": null,
-      "m2Result": "PENDING",
-      "m2Label": "menunggu",
+      "m2Result": "NOT_FILLED",
+      "m2Label": "tidak terisi",
       "m2R": null,
       "m2EntryWib": null,
-      "m2ResultWib": null,
+      "m2ResultWib": "2026-12-26 20:58",
       "m2Notes": [
-        "Menunggu entry tersentuh."
+        "Habis waktu tanpa entry tersentuh (0R)."
       ],
       "sourceExitWib": null
     },
@@ -74791,13 +75801,13 @@
       "sourceResult": null,
       "sourceR": null,
       "priceDataError": null,
-      "m2Result": "PENDING",
-      "m2Label": "menunggu",
+      "m2Result": "NOT_FILLED",
+      "m2Label": "tidak terisi",
       "m2R": null,
       "m2EntryWib": null,
-      "m2ResultWib": null,
+      "m2ResultWib": "2026-12-26 20:58",
       "m2Notes": [
-        "Menunggu entry tersentuh."
+        "Habis waktu tanpa entry tersentuh (0R)."
       ],
       "sourceExitWib": null
     },
@@ -74837,13 +75847,13 @@
       "sourceResult": null,
       "sourceR": null,
       "priceDataError": null,
-      "m2Result": "PENDING",
-      "m2Label": "menunggu",
+      "m2Result": "NOT_FILLED",
+      "m2Label": "tidak terisi",
       "m2R": null,
       "m2EntryWib": null,
-      "m2ResultWib": null,
+      "m2ResultWib": "2026-12-26 20:58",
       "m2Notes": [
-        "Menunggu entry tersentuh."
+        "Habis waktu tanpa entry tersentuh (0R)."
       ],
       "sourceExitWib": null
     },
@@ -74883,13 +75893,13 @@
       "sourceResult": null,
       "sourceR": null,
       "priceDataError": null,
-      "m2Result": "PENDING",
-      "m2Label": "menunggu",
+      "m2Result": "NOT_FILLED",
+      "m2Label": "tidak terisi",
       "m2R": null,
       "m2EntryWib": null,
-      "m2ResultWib": null,
+      "m2ResultWib": "2026-12-26 20:58",
       "m2Notes": [
-        "Menunggu entry tersentuh."
+        "Habis waktu tanpa entry tersentuh (0R)."
       ],
       "sourceExitWib": null
     },
@@ -74929,13 +75939,13 @@
       "sourceResult": null,
       "sourceR": null,
       "priceDataError": null,
-      "m2Result": "PENDING",
-      "m2Label": "menunggu",
+      "m2Result": "NOT_FILLED",
+      "m2Label": "tidak terisi",
       "m2R": null,
       "m2EntryWib": null,
-      "m2ResultWib": null,
+      "m2ResultWib": "2026-12-26 20:58",
       "m2Notes": [
-        "Menunggu entry tersentuh."
+        "Habis waktu tanpa entry tersentuh (0R)."
       ],
       "sourceExitWib": null
     },
@@ -74975,13 +75985,13 @@
       "sourceResult": null,
       "sourceR": null,
       "priceDataError": null,
-      "m2Result": "PENDING",
-      "m2Label": "menunggu",
+      "m2Result": "NOT_FILLED",
+      "m2Label": "tidak terisi",
       "m2R": null,
       "m2EntryWib": null,
-      "m2ResultWib": null,
+      "m2ResultWib": "2026-12-26 20:58",
       "m2Notes": [
-        "Menunggu entry tersentuh."
+        "Habis waktu tanpa entry tersentuh (0R)."
       ],
       "sourceExitWib": null
     },
@@ -75068,13 +76078,13 @@
       "sourceResult": null,
       "sourceR": null,
       "priceDataError": null,
-      "m2Result": "PENDING",
-      "m2Label": "menunggu",
+      "m2Result": "NOT_FILLED",
+      "m2Label": "tidak terisi",
       "m2R": null,
       "m2EntryWib": null,
-      "m2ResultWib": null,
+      "m2ResultWib": "2026-12-26 20:58",
       "m2Notes": [
-        "Menunggu entry tersentuh."
+        "Habis waktu tanpa entry tersentuh (0R)."
       ],
       "sourceExitWib": null
     },
@@ -75161,13 +76171,13 @@
       "sourceResult": null,
       "sourceR": null,
       "priceDataError": null,
-      "m2Result": "PENDING",
-      "m2Label": "menunggu",
+      "m2Result": "EXPIRED_FILLED",
+      "m2Label": "kedaluwarsa",
       "m2R": null,
       "m2EntryWib": "2026-12-25 17:00",
-      "m2ResultWib": null,
+      "m2ResultWib": "2026-12-26 20:58",
       "m2Notes": [
-        "Entry terisi; menunggu TP/SL/due."
+        "Terisi tetapi TP/SL tidak tercapai sebelum due; dinilai di close candle terakhir (tidak dihitung menang/kalah)."
       ],
       "sourceExitWib": null
     },
@@ -75207,13 +76217,13 @@
       "sourceResult": null,
       "sourceR": null,
       "priceDataError": null,
-      "m2Result": "PENDING",
-      "m2Label": "menunggu",
+      "m2Result": "NOT_FILLED",
+      "m2Label": "tidak terisi",
       "m2R": null,
       "m2EntryWib": null,
-      "m2ResultWib": null,
+      "m2ResultWib": "2026-12-26 20:58",
       "m2Notes": [
-        "Menunggu entry tersentuh."
+        "Habis waktu tanpa entry tersentuh (0R)."
       ],
       "sourceExitWib": null
     },
@@ -75300,13 +76310,13 @@
       "sourceResult": null,
       "sourceR": null,
       "priceDataError": null,
-      "m2Result": "PENDING",
-      "m2Label": "menunggu",
+      "m2Result": "NOT_FILLED",
+      "m2Label": "tidak terisi",
       "m2R": null,
       "m2EntryWib": null,
-      "m2ResultWib": null,
+      "m2ResultWib": "2026-12-26 20:58",
       "m2Notes": [
-        "Menunggu entry tersentuh."
+        "Habis waktu tanpa entry tersentuh (0R)."
       ],
       "sourceExitWib": null
     },
@@ -75346,13 +76356,13 @@
       "sourceResult": null,
       "sourceR": null,
       "priceDataError": null,
-      "m2Result": "PENDING",
-      "m2Label": "menunggu",
+      "m2Result": "NOT_FILLED",
+      "m2Label": "tidak terisi",
       "m2R": null,
       "m2EntryWib": null,
-      "m2ResultWib": null,
+      "m2ResultWib": "2026-12-26 20:58",
       "m2Notes": [
-        "Menunggu entry tersentuh."
+        "Habis waktu tanpa entry tersentuh (0R)."
       ],
       "sourceExitWib": null
     },
@@ -330338,6 +331348,604 @@
     "withWarnings": [],
     "nearDuplicates": [
       {
+        "id": "crypto-e0c105333aca",
+        "engine": "crypto",
+        "analysisWib": "2026-12-26 23:09",
+        "analysisUtc": "2026-12-26T16:09:23.890Z",
+        "ticker": "XLM",
+        "direction": "LONG",
+        "entryType": "limit",
+        "entry": 0.111,
+        "entryRange": null,
+        "tp": [
+          0.116
+        ],
+        "sl": 0.109,
+        "rr": 2.5,
+        "riskPct": null,
+        "reason": "Sweep Monday Low, lalu reclaim",
+        "timeframe": "4H",
+        "originalStatus": "Menunggu retest",
+        "latestOriginalStatus": "Menunggu retest",
+        "result": "PENDING",
+        "resultWib": null,
+        "resultTimeSource": null,
+        "entryWib": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "clusterId": "crypto-f36f6a3ef4c9",
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "sourceR": null,
+        "priceDataError": null,
+        "m2Result": "PENDING",
+        "m2Label": "menunggu",
+        "m2R": null,
+        "m2EntryWib": null,
+        "m2ResultWib": null,
+        "m2Notes": [
+          "Menunggu entry tersentuh."
+        ],
+        "sourceExitWib": null
+      },
+      {
+        "id": "crypto-6792ec488af5",
+        "engine": "crypto",
+        "analysisWib": "2026-12-26 23:09",
+        "analysisUtc": "2026-12-26T16:09:23.890Z",
+        "ticker": "ZEC",
+        "direction": "LONG",
+        "entryType": "limit",
+        "entry": 608.8,
+        "entryRange": null,
+        "tp": [
+          728.2
+        ],
+        "sl": 580.7,
+        "rr": 4.25,
+        "riskPct": null,
+        "reason": "Sweep Monday Low, lalu reclaim",
+        "timeframe": "4H",
+        "originalStatus": "Jauh",
+        "latestOriginalStatus": "Jauh",
+        "result": "PENDING",
+        "resultWib": null,
+        "resultTimeSource": null,
+        "entryWib": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "clusterId": "crypto-31078d755102",
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "sourceR": null,
+        "priceDataError": null,
+        "m2Result": "PENDING",
+        "m2Label": "menunggu",
+        "m2R": null,
+        "m2EntryWib": null,
+        "m2ResultWib": null,
+        "m2Notes": [
+          "Menunggu entry tersentuh."
+        ],
+        "sourceExitWib": null
+      },
+      {
+        "id": "crypto-bd9751b22f04",
+        "engine": "crypto",
+        "analysisWib": "2026-12-26 23:09",
+        "analysisUtc": "2026-12-26T16:09:23.890Z",
+        "ticker": "AT",
+        "direction": "LONG",
+        "entryType": "limit",
+        "entry": 0.0425,
+        "entryRange": null,
+        "tp": [
+          0.104
+        ],
+        "sl": 0.0394,
+        "rr": 19.84,
+        "riskPct": null,
+        "reason": "Sweep Monday Low, lalu reclaim",
+        "timeframe": "4H",
+        "originalStatus": "Jauh",
+        "latestOriginalStatus": "Jauh",
+        "result": "PENDING",
+        "resultWib": null,
+        "resultTimeSource": null,
+        "entryWib": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "clusterId": "crypto-129734c57b27",
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "sourceR": null,
+        "priceDataError": null,
+        "m2Result": "PENDING",
+        "m2Label": "menunggu",
+        "m2R": null,
+        "m2EntryWib": null,
+        "m2ResultWib": null,
+        "m2Notes": [
+          "Menunggu entry tersentuh."
+        ],
+        "sourceExitWib": null
+      },
+      {
+        "id": "crypto-467f34857570",
+        "engine": "crypto",
+        "analysisWib": "2026-12-26 23:09",
+        "analysisUtc": "2026-12-26T16:09:23.890Z",
+        "ticker": "MON",
+        "direction": "LONG",
+        "entryType": "limit",
+        "entry": 0.00742,
+        "entryRange": null,
+        "tp": [
+          0.00784
+        ],
+        "sl": 0.00709,
+        "rr": 1.27,
+        "riskPct": null,
+        "reason": "Sweep Monday Low, lalu reclaim",
+        "timeframe": "4H",
+        "originalStatus": "Jauh",
+        "latestOriginalStatus": "Jauh",
+        "result": "PENDING",
+        "resultWib": null,
+        "resultTimeSource": null,
+        "entryWib": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "clusterId": "crypto-caedd30cdcc4",
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "sourceR": null,
+        "priceDataError": null,
+        "m2Result": "PENDING",
+        "m2Label": "menunggu",
+        "m2R": null,
+        "m2EntryWib": null,
+        "m2ResultWib": null,
+        "m2Notes": [
+          "Menunggu entry tersentuh."
+        ],
+        "sourceExitWib": null
+      },
+      {
+        "id": "crypto-57b56dbeae73",
+        "engine": "crypto",
+        "analysisWib": "2026-12-26 23:09",
+        "analysisUtc": "2026-12-26T16:09:23.890Z",
+        "ticker": "ORCA",
+        "direction": "LONG",
+        "entryType": "limit",
+        "entry": 0.935,
+        "entryRange": null,
+        "tp": [
+          1.016
+        ],
+        "sl": 0.898,
+        "rr": 2.19,
+        "riskPct": null,
+        "reason": "Sweep Monday Low, lalu reclaim",
+        "timeframe": "4H",
+        "originalStatus": "Jauh",
+        "latestOriginalStatus": "Jauh",
+        "result": "PENDING",
+        "resultWib": null,
+        "resultTimeSource": null,
+        "entryWib": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "clusterId": "crypto-9b2717cbe70a",
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "sourceR": null,
+        "priceDataError": null,
+        "m2Result": "PENDING",
+        "m2Label": "menunggu",
+        "m2R": null,
+        "m2EntryWib": null,
+        "m2ResultWib": null,
+        "m2Notes": [
+          "Menunggu entry tersentuh."
+        ],
+        "sourceExitWib": null
+      },
+      {
+        "id": "crypto-b3d2bd1ca131",
+        "engine": "crypto",
+        "analysisWib": "2026-12-26 23:09",
+        "analysisUtc": "2026-12-26T16:09:23.890Z",
+        "ticker": "XRP",
+        "direction": "LONG",
+        "entryType": "limit",
+        "entry": 0.744,
+        "entryRange": null,
+        "tp": [
+          0.77
+        ],
+        "sl": 0.73,
+        "rr": 1.86,
+        "riskPct": null,
+        "reason": "Sweep Monday Low, lalu reclaim",
+        "timeframe": "4H",
+        "originalStatus": "Jauh",
+        "latestOriginalStatus": "Jauh",
+        "result": "PENDING",
+        "resultWib": null,
+        "resultTimeSource": null,
+        "entryWib": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "clusterId": "crypto-e4e4ac15cc5c",
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "sourceR": null,
+        "priceDataError": null,
+        "m2Result": "PENDING",
+        "m2Label": "menunggu",
+        "m2R": null,
+        "m2EntryWib": null,
+        "m2ResultWib": null,
+        "m2Notes": [
+          "Menunggu entry tersentuh."
+        ],
+        "sourceExitWib": null
+      },
+      {
+        "id": "crypto-c8f59f789d98",
+        "engine": "crypto",
+        "analysisWib": "2026-12-26 23:09",
+        "analysisUtc": "2026-12-26T16:09:23.890Z",
+        "ticker": "INJ",
+        "direction": "LONG",
+        "entryType": "limit",
+        "entry": 4.759,
+        "entryRange": null,
+        "tp": [
+          5.032
+        ],
+        "sl": 4.657,
+        "rr": 2.68,
+        "riskPct": null,
+        "reason": "Sweep Monday Low, lalu reclaim",
+        "timeframe": "4H",
+        "originalStatus": "Jauh",
+        "latestOriginalStatus": "Jauh",
+        "result": "PENDING",
+        "resultWib": null,
+        "resultTimeSource": null,
+        "entryWib": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "clusterId": "crypto-f36d8f36603b",
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "sourceR": null,
+        "priceDataError": null,
+        "m2Result": "PENDING",
+        "m2Label": "menunggu",
+        "m2R": null,
+        "m2EntryWib": null,
+        "m2ResultWib": null,
+        "m2Notes": [
+          "Menunggu entry tersentuh."
+        ],
+        "sourceExitWib": null
+      },
+      {
+        "id": "crypto-26030d5c5508",
+        "engine": "crypto",
+        "analysisWib": "2026-12-26 23:09",
+        "analysisUtc": "2026-12-26T16:09:23.890Z",
+        "ticker": "ARB",
+        "direction": "LONG",
+        "entryType": "limit",
+        "entry": 0.102,
+        "entryRange": null,
+        "tp": [
+          0.105
+        ],
+        "sl": 0.0986,
+        "rr": 0.88,
+        "riskPct": null,
+        "reason": "Sweep Monday Low, lalu reclaim",
+        "timeframe": "4H",
+        "originalStatus": "Menunggu retest",
+        "latestOriginalStatus": "Menunggu retest",
+        "result": "PENDING",
+        "resultWib": null,
+        "resultTimeSource": null,
+        "entryWib": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "clusterId": "crypto-b1ce8778f0f8",
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "sourceR": null,
+        "priceDataError": null,
+        "m2Result": "PENDING",
+        "m2Label": "menunggu",
+        "m2R": null,
+        "m2EntryWib": null,
+        "m2ResultWib": null,
+        "m2Notes": [
+          "Menunggu entry tersentuh."
+        ],
+        "sourceExitWib": null
+      },
+      {
+        "id": "crypto-a3cbb4d8cb60",
+        "engine": "crypto",
+        "analysisWib": "2026-12-26 23:09",
+        "analysisUtc": "2026-12-26T16:09:23.890Z",
+        "ticker": "ADA",
+        "direction": "LONG",
+        "entryType": "limit",
+        "entry": 0.124,
+        "entryRange": null,
+        "tp": [
+          0.135
+        ],
+        "sl": 0.121,
+        "rr": 3.67,
+        "riskPct": null,
+        "reason": "Sweep Monday Low, lalu reclaim",
+        "timeframe": "4H",
+        "originalStatus": "Menunggu retest",
+        "latestOriginalStatus": "Menunggu retest",
+        "result": "PENDING",
+        "resultWib": null,
+        "resultTimeSource": null,
+        "entryWib": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "clusterId": "crypto-41a2829b7395",
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "sourceR": null,
+        "priceDataError": null,
+        "m2Result": "PENDING",
+        "m2Label": "menunggu",
+        "m2R": null,
+        "m2EntryWib": null,
+        "m2ResultWib": null,
+        "m2Notes": [
+          "Menunggu entry tersentuh."
+        ],
+        "sourceExitWib": null
+      },
+      {
+        "id": "crypto-f743a641778f",
+        "engine": "crypto",
+        "analysisWib": "2026-12-26 23:09",
+        "analysisUtc": "2026-12-26T16:09:23.890Z",
+        "ticker": "ME",
+        "direction": "LONG",
+        "entryType": "limit",
+        "entry": 0.0269,
+        "entryRange": null,
+        "tp": [
+          0.0301
+        ],
+        "sl": 0.0254,
+        "rr": 2.13,
+        "riskPct": null,
+        "reason": "Sweep Monday Low, lalu reclaim",
+        "timeframe": "4H",
+        "originalStatus": "Jauh",
+        "latestOriginalStatus": "Jauh",
+        "result": "PENDING",
+        "resultWib": null,
+        "resultTimeSource": null,
+        "entryWib": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "clusterId": "crypto-31f3c878c91a",
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "sourceR": null,
+        "priceDataError": null,
+        "m2Result": "PENDING",
+        "m2Label": "menunggu",
+        "m2R": null,
+        "m2EntryWib": null,
+        "m2ResultWib": null,
+        "m2Notes": [
+          "Menunggu entry tersentuh."
+        ],
+        "sourceExitWib": null
+      },
+      {
+        "id": "crypto-9500e691fe51",
+        "engine": "crypto",
+        "analysisWib": "2026-12-26 23:09",
+        "analysisUtc": "2026-12-26T16:09:23.890Z",
+        "ticker": "PUMP",
+        "direction": "SHORT",
+        "entryType": "limit",
+        "entry": 0.00318,
+        "entryRange": null,
+        "tp": [
+          0.00266
+        ],
+        "sl": 0.00327,
+        "rr": 5.78,
+        "riskPct": null,
+        "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah",
+        "timeframe": "4H",
+        "originalStatus": "Menunggu retest",
+        "latestOriginalStatus": "Menunggu retest",
+        "result": "PENDING",
+        "resultWib": null,
+        "resultTimeSource": null,
+        "entryWib": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "clusterId": "crypto-131f41ad2b1f",
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "sourceR": null,
+        "priceDataError": null,
+        "m2Result": "PENDING",
+        "m2Label": "menunggu",
+        "m2R": null,
+        "m2EntryWib": null,
+        "m2ResultWib": null,
+        "m2Notes": [
+          "Menunggu entry tersentuh."
+        ],
+        "sourceExitWib": null
+      },
+      {
+        "id": "crypto-a10e528cf1e2",
+        "engine": "crypto",
+        "analysisWib": "2026-12-26 23:09",
+        "analysisUtc": "2026-12-26T16:09:23.890Z",
+        "ticker": "HYPE",
+        "direction": "SHORT",
+        "entryType": "limit",
+        "entry": 70.38,
+        "entryRange": null,
+        "tp": [
+          63.635
+        ],
+        "sl": 71.405,
+        "rr": 6.58,
+        "riskPct": null,
+        "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah",
+        "timeframe": "4H",
+        "originalStatus": "Aktif",
+        "latestOriginalStatus": "Aktif",
+        "result": "PENDING",
+        "resultWib": null,
+        "resultTimeSource": null,
+        "entryWib": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "clusterId": "crypto-a1eb41151ff4",
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "sourceR": null,
+        "priceDataError": null,
+        "m2Result": "PENDING",
+        "m2Label": "menunggu",
+        "m2R": null,
+        "m2EntryWib": null,
+        "m2ResultWib": null,
+        "m2Notes": [
+          "Menunggu entry tersentuh."
+        ],
+        "sourceExitWib": null
+      },
+      {
+        "id": "crypto-0f107a1fa57a",
+        "engine": "crypto",
+        "analysisWib": "2026-12-26 23:09",
+        "analysisUtc": "2026-12-26T16:09:23.890Z",
+        "ticker": "ZKC",
+        "direction": "SHORT",
+        "entryType": "limit",
+        "entry": 0.022,
+        "entryRange": null,
+        "tp": [
+          0.0155
+        ],
+        "sl": 0.023,
+        "rr": 6.5,
+        "riskPct": null,
+        "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah",
+        "timeframe": "4H",
+        "originalStatus": "Jauh",
+        "latestOriginalStatus": "Jauh",
+        "result": "PENDING",
+        "resultWib": null,
+        "resultTimeSource": null,
+        "entryWib": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "clusterId": "crypto-7e5efc966cd4",
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "sourceR": null,
+        "priceDataError": null,
+        "m2Result": "PENDING",
+        "m2Label": "menunggu",
+        "m2R": null,
+        "m2EntryWib": null,
+        "m2ResultWib": null,
+        "m2Notes": [
+          "Menunggu entry tersentuh."
+        ],
+        "sourceExitWib": null
+      },
+      {
         "id": "crypto-882129a3a3f1",
         "engine": "crypto",
         "analysisWib": "2026-12-26 16:38",
@@ -330363,9 +331971,9 @@
         "entryWib": null,
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "Menunggu entry tersentuh."
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "WAITING_ENTRY",
         "warnings": [],
         "clusterId": "crypto-07be57d2dcbe",
         "isPrimary": false,
@@ -330403,15 +332011,15 @@
         "timeframe": "4H",
         "originalStatus": "Jauh",
         "latestOriginalStatus": "Jauh",
-        "result": "PENDING",
-        "resultWib": null,
-        "resultTimeSource": null,
+        "result": "EXPIRED",
+        "resultWib": "2026-12-26 16:39",
+        "resultTimeSource": "candle",
         "entryWib": null,
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "EXPIRED: TP_REACHED_BEFORE_ENTRY"
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "TP_REACHED_BEFORE_ENTRY",
         "warnings": [],
         "clusterId": "crypto-31078d755102",
         "isPrimary": false,
@@ -330449,15 +332057,15 @@
         "timeframe": "4H",
         "originalStatus": "Jauh",
         "latestOriginalStatus": "Jauh",
-        "result": "PENDING",
-        "resultWib": null,
-        "resultTimeSource": null,
+        "result": "EXPIRED",
+        "resultWib": "2026-12-26 16:39",
+        "resultTimeSource": "candle",
         "entryWib": null,
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "EXPIRED: TP_REACHED_BEFORE_ENTRY"
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "TP_REACHED_BEFORE_ENTRY",
         "warnings": [],
         "clusterId": "crypto-ec0968ef2a58",
         "isPrimary": false,
@@ -330501,9 +332109,9 @@
         "entryWib": null,
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "Menunggu entry tersentuh."
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "WAITING_ENTRY",
         "warnings": [],
         "clusterId": "crypto-129734c57b27",
         "isPrimary": false,
@@ -330541,15 +332149,15 @@
         "timeframe": "4H",
         "originalStatus": "Jauh",
         "latestOriginalStatus": "Jauh",
-        "result": "PENDING",
-        "resultWib": null,
-        "resultTimeSource": null,
+        "result": "EXPIRED",
+        "resultWib": "2026-12-26 16:39",
+        "resultTimeSource": "candle",
         "entryWib": null,
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "EXPIRED: TP_REACHED_BEFORE_ENTRY"
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "TP_REACHED_BEFORE_ENTRY",
         "warnings": [],
         "clusterId": "crypto-76f1e1b3159a",
         "isPrimary": false,
@@ -330587,15 +332195,15 @@
         "timeframe": "4H",
         "originalStatus": "Jauh",
         "latestOriginalStatus": "Jauh",
-        "result": "PENDING",
-        "resultWib": null,
-        "resultTimeSource": null,
+        "result": "EXPIRED",
+        "resultWib": "2026-12-26 16:39",
+        "resultTimeSource": "candle",
         "entryWib": null,
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "EXPIRED: TP_REACHED_BEFORE_ENTRY"
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "TP_REACHED_BEFORE_ENTRY",
         "warnings": [],
         "clusterId": "crypto-f36d8f36603b",
         "isPrimary": false,
@@ -330639,9 +332247,9 @@
         "entryWib": null,
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "Menunggu entry tersentuh."
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "WAITING_ENTRY",
         "warnings": [],
         "clusterId": "crypto-b1ce8778f0f8",
         "isPrimary": false,
@@ -330685,9 +332293,9 @@
         "entryWib": null,
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "Menunggu entry tersentuh."
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "WAITING_ENTRY",
         "warnings": [],
         "clusterId": "crypto-28cb83c40beb",
         "isPrimary": false,
@@ -330731,9 +332339,9 @@
         "entryWib": null,
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "Menunggu entry tersentuh."
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "WAITING_ENTRY",
         "warnings": [],
         "clusterId": "crypto-b5ae93825db6",
         "isPrimary": false,
@@ -330777,9 +332385,9 @@
         "entryWib": null,
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "Menunggu entry tersentuh."
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "WAITING_ENTRY",
         "warnings": [],
         "clusterId": "crypto-d6eecad845d4",
         "isPrimary": false,
@@ -330823,9 +332431,9 @@
         "entryWib": null,
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "Menunggu entry tersentuh."
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "WAITING_ENTRY",
         "warnings": [],
         "clusterId": "crypto-d16911b1af06",
         "isPrimary": false,
@@ -330869,9 +332477,9 @@
         "entryWib": null,
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "Menunggu entry tersentuh."
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "WAITING_ENTRY",
         "warnings": [],
         "clusterId": "crypto-131f41ad2b1f",
         "isPrimary": false,
@@ -330915,9 +332523,9 @@
         "entryWib": null,
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "Menunggu entry tersentuh."
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "WAITING_ENTRY",
         "warnings": [],
         "clusterId": "crypto-a1eb41151ff4",
         "isPrimary": false,
@@ -338825,15 +340433,15 @@
         "timeframe": "4H",
         "originalStatus": "Jauh",
         "latestOriginalStatus": "Jauh",
-        "result": "PENDING",
-        "resultWib": null,
-        "resultTimeSource": null,
+        "result": "EXPIRED",
+        "resultWib": "2026-12-26 18:18",
+        "resultTimeSource": "timeout",
         "entryWib": null,
         "r": null,
         "notes": [
-          "Menunggu entry tersentuh."
+          "Entry tidak tersentuh dalam batas waktu evaluasi."
         ],
-        "reasonCode": "WAITING_ENTRY",
+        "reasonCode": "ENTRY_TTL",
         "warnings": [],
         "clusterId": "crypto-593d308c24cf",
         "isPrimary": false,
@@ -338917,15 +340525,15 @@
         "timeframe": "4H",
         "originalStatus": "Menunggu retest",
         "latestOriginalStatus": "Menunggu retest",
-        "result": "PENDING",
-        "resultWib": null,
-        "resultTimeSource": null,
+        "result": "EXPIRED",
+        "resultWib": "2026-12-26 18:18",
+        "resultTimeSource": "timeout",
         "entryWib": null,
         "r": null,
         "notes": [
-          "Menunggu entry tersentuh."
+          "Entry tidak tersentuh dalam batas waktu evaluasi."
         ],
-        "reasonCode": "WAITING_ENTRY",
+        "reasonCode": "ENTRY_TTL",
         "warnings": [],
         "clusterId": "crypto-178d1ee2cb8b",
         "isPrimary": false,
@@ -345070,13 +346678,13 @@
         "sourceResult": null,
         "sourceR": null,
         "priceDataError": null,
-        "m2Result": "PENDING",
-        "m2Label": "menunggu",
+        "m2Result": "EXPIRED_FILLED",
+        "m2Label": "kedaluwarsa",
         "m2R": null,
         "m2EntryWib": "2026-12-23 00:00",
-        "m2ResultWib": null,
+        "m2ResultWib": "2026-12-26 20:58",
         "m2Notes": [
-          "Entry terisi; menunggu TP/SL/due."
+          "Terisi tetapi TP/SL tidak tercapai sebelum due; dinilai di close candle terakhir (tidak dihitung menang/kalah)."
         ],
         "sourceExitWib": null
       },
@@ -345163,13 +346771,13 @@
         "sourceResult": null,
         "sourceR": null,
         "priceDataError": null,
-        "m2Result": "PENDING",
-        "m2Label": "menunggu",
+        "m2Result": "NOT_FILLED",
+        "m2Label": "tidak terisi",
         "m2R": null,
         "m2EntryWib": null,
-        "m2ResultWib": null,
+        "m2ResultWib": "2026-12-26 20:58",
         "m2Notes": [
-          "Menunggu entry tersentuh."
+          "Habis waktu tanpa entry tersentuh (0R)."
         ],
         "sourceExitWib": null
       },
@@ -345209,13 +346817,13 @@
         "sourceResult": null,
         "sourceR": null,
         "priceDataError": null,
-        "m2Result": "PENDING",
-        "m2Label": "menunggu",
+        "m2Result": "NOT_FILLED",
+        "m2Label": "tidak terisi",
         "m2R": null,
         "m2EntryWib": null,
-        "m2ResultWib": null,
+        "m2ResultWib": "2026-12-26 20:58",
         "m2Notes": [
-          "Menunggu entry tersentuh."
+          "Habis waktu tanpa entry tersentuh (0R)."
         ],
         "sourceExitWib": null
       },
@@ -345255,13 +346863,13 @@
         "sourceResult": null,
         "sourceR": null,
         "priceDataError": null,
-        "m2Result": "PENDING",
-        "m2Label": "menunggu",
+        "m2Result": "NOT_FILLED",
+        "m2Label": "tidak terisi",
         "m2R": null,
         "m2EntryWib": null,
-        "m2ResultWib": null,
+        "m2ResultWib": "2026-12-26 20:58",
         "m2Notes": [
-          "Menunggu entry tersentuh."
+          "Habis waktu tanpa entry tersentuh (0R)."
         ],
         "sourceExitWib": null
       },
@@ -345301,13 +346909,13 @@
         "sourceResult": null,
         "sourceR": null,
         "priceDataError": null,
-        "m2Result": "PENDING",
-        "m2Label": "menunggu",
+        "m2Result": "NOT_FILLED",
+        "m2Label": "tidak terisi",
         "m2R": null,
         "m2EntryWib": null,
-        "m2ResultWib": null,
+        "m2ResultWib": "2026-12-26 20:58",
         "m2Notes": [
-          "Menunggu entry tersentuh."
+          "Habis waktu tanpa entry tersentuh (0R)."
         ],
         "sourceExitWib": null
       },
@@ -345347,13 +346955,13 @@
         "sourceResult": null,
         "sourceR": null,
         "priceDataError": null,
-        "m2Result": "PENDING",
-        "m2Label": "menunggu",
+        "m2Result": "NOT_FILLED",
+        "m2Label": "tidak terisi",
         "m2R": null,
         "m2EntryWib": null,
-        "m2ResultWib": null,
+        "m2ResultWib": "2026-12-26 20:58",
         "m2Notes": [
-          "Menunggu entry tersentuh."
+          "Habis waktu tanpa entry tersentuh (0R)."
         ],
         "sourceExitWib": null
       },
@@ -345393,13 +347001,13 @@
         "sourceResult": null,
         "sourceR": null,
         "priceDataError": null,
-        "m2Result": "PENDING",
-        "m2Label": "menunggu",
+        "m2Result": "NOT_FILLED",
+        "m2Label": "tidak terisi",
         "m2R": null,
         "m2EntryWib": null,
-        "m2ResultWib": null,
+        "m2ResultWib": "2026-12-26 20:58",
         "m2Notes": [
-          "Menunggu entry tersentuh."
+          "Habis waktu tanpa entry tersentuh (0R)."
         ],
         "sourceExitWib": null
       },
@@ -345439,13 +347047,13 @@
         "sourceResult": null,
         "sourceR": null,
         "priceDataError": null,
-        "m2Result": "PENDING",
-        "m2Label": "menunggu",
+        "m2Result": "EXPIRED_FILLED",
+        "m2Label": "kedaluwarsa",
         "m2R": null,
         "m2EntryWib": "2026-12-25 17:00",
-        "m2ResultWib": null,
+        "m2ResultWib": "2026-12-26 20:58",
         "m2Notes": [
-          "Entry terisi; menunggu TP/SL/due."
+          "Terisi tetapi TP/SL tidak tercapai sebelum due; dinilai di close candle terakhir (tidak dihitung menang/kalah)."
         ],
         "sourceExitWib": null
       },
@@ -345485,13 +347093,13 @@
         "sourceResult": null,
         "sourceR": null,
         "priceDataError": null,
-        "m2Result": "PENDING",
-        "m2Label": "menunggu",
+        "m2Result": "NOT_FILLED",
+        "m2Label": "tidak terisi",
         "m2R": null,
         "m2EntryWib": null,
-        "m2ResultWib": null,
+        "m2ResultWib": "2026-12-26 20:58",
         "m2Notes": [
-          "Menunggu entry tersentuh."
+          "Habis waktu tanpa entry tersentuh (0R)."
         ],
         "sourceExitWib": null
       },
@@ -345531,13 +347139,13 @@
         "sourceResult": null,
         "sourceR": null,
         "priceDataError": null,
-        "m2Result": "PENDING",
-        "m2Label": "menunggu",
+        "m2Result": "NOT_FILLED",
+        "m2Label": "tidak terisi",
         "m2R": null,
         "m2EntryWib": null,
-        "m2ResultWib": null,
+        "m2ResultWib": "2026-12-26 20:58",
         "m2Notes": [
-          "Menunggu entry tersentuh."
+          "Habis waktu tanpa entry tersentuh (0R)."
         ],
         "sourceExitWib": null
       },
@@ -446661,18 +448269,18 @@
   },
   "diagnostics": {
     "lastRun": {
-      "runAtUtc": "2026-12-26T09:38:04.177Z",
+      "runAtUtc": "2026-12-26T16:09:23.652Z",
       "engines": {
         "crypto": {
           "status": "OK",
-          "cards": 38,
-          "parsed": 38,
-          "added": 19,
+          "cards": 36,
+          "parsed": 36,
+          "added": 21,
           "errors": [],
           "warnings": [],
           "emptyKind": null,
           "httpStatus": 200,
-          "durationMs": 8363,
+          "durationMs": 9126,
           "forward": null,
           "trackingStarted": false
         },
@@ -446685,7 +448293,7 @@
           "warnings": [],
           "emptyKind": null,
           "httpStatus": 200,
-          "durationMs": 445,
+          "durationMs": 346,
           "forward": {
             "ready": false,
             "locked": true,
@@ -446698,73 +448306,21 @@
               "diabaikan_mesin_lain": 0,
               "dilewati_dedupe": 1044
             },
-            "dibuat": "2026-12-26T05:17:34.278Z"
+            "dibuat": "2026-12-26T12:42:39.615Z"
           },
           "trackingStarted": false
         }
       },
       "evaluation": {
-        "checked": 324,
-        "changed": 27,
-        "checkedM2": 659,
-        "changedM2": 68,
+        "checked": 318,
+        "changed": 9,
+        "checkedM2": 631,
+        "changedM2": 34,
         "errors": []
       },
       "fatal": null
     },
     "runs": [
-      {
-        "runAtUtc": "2026-12-12T04:02:32.380Z",
-        "engines": {
-          "crypto": {
-            "status": "OK",
-            "cards": 31,
-            "parsed": 31,
-            "added": 28,
-            "errors": [],
-            "warnings": [],
-            "emptyKind": null,
-            "httpStatus": 200,
-            "durationMs": 9491,
-            "forward": null,
-            "trackingStarted": false
-          },
-          "tn": {
-            "status": "OK",
-            "cards": 1218,
-            "parsed": 1218,
-            "added": 0,
-            "errors": [],
-            "warnings": [],
-            "emptyKind": null,
-            "httpStatus": 200,
-            "durationMs": 237,
-            "forward": {
-              "ready": false,
-              "locked": true,
-              "counts": {
-                "tercatat_sesuai_protokol": 439,
-                "selesai": 413,
-                "menunggu": 26,
-                "terisi": 251,
-                "minggu_berbeda": 9,
-                "diabaikan_mesin_lain": 0,
-                "dilewati_dedupe": 764
-              },
-              "dibuat": "2026-12-11T12:11:43.890Z"
-            },
-            "trackingStarted": false
-          }
-        },
-        "evaluation": {
-          "checked": 169,
-          "changed": 23,
-          "checkedM2": 519,
-          "changedM2": 118,
-          "errors": []
-        },
-        "fatal": null
-      },
       {
         "runAtUtc": "2026-12-12T19:59:25.402Z",
         "engines": {
@@ -449311,6 +450867,58 @@
           "changed": 27,
           "checkedM2": 659,
           "changedM2": 68,
+          "errors": []
+        },
+        "fatal": null
+      },
+      {
+        "runAtUtc": "2026-12-26T16:09:23.652Z",
+        "engines": {
+          "crypto": {
+            "status": "OK",
+            "cards": 36,
+            "parsed": 36,
+            "added": 21,
+            "errors": [],
+            "warnings": [],
+            "emptyKind": null,
+            "httpStatus": 200,
+            "durationMs": 9126,
+            "forward": null,
+            "trackingStarted": false
+          },
+          "tn": {
+            "status": "OK",
+            "cards": 1641,
+            "parsed": 1641,
+            "added": 0,
+            "errors": [],
+            "warnings": [],
+            "emptyKind": null,
+            "httpStatus": 200,
+            "durationMs": 346,
+            "forward": {
+              "ready": false,
+              "locked": true,
+              "counts": {
+                "tercatat_sesuai_protokol": 582,
+                "selesai": 530,
+                "menunggu": 52,
+                "terisi": 306,
+                "minggu_berbeda": 11,
+                "diabaikan_mesin_lain": 0,
+                "dilewati_dedupe": 1044
+              },
+              "dibuat": "2026-12-26T12:42:39.615Z"
+            },
+            "trackingStarted": false
+          }
+        },
+        "evaluation": {
+          "checked": 318,
+          "changed": 9,
+          "checkedM2": 631,
+          "changedM2": 34,
           "errors": []
         },
         "fatal": null
